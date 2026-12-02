@@ -26,6 +26,17 @@ const enum ElementType {
     content,
     header,
     topBar,
+    button,
+    container,
+}
+
+const container = {
+    background: "rgba(255, 255, 255, 0.05)",
+    borderRadius: "6px",
+    boxShadow: "0 4px 30px rgba(0, 0, 0, 0.1)",
+    backdropFilter: "blur(5px)",
+    WebkitBackdropFilter: "blur(5px)",
+    border: "1px solid rgba(255, 255, 255, 0.3)",
 }
 
 const style: { [key in keyof typeof ElementType]: React.CSSProperties } = {
@@ -54,16 +65,20 @@ const style: { [key in keyof typeof ElementType]: React.CSSProperties } = {
         top: 0,
         zIndex: 1000,
 
-        background: "rgba(255, 255, 255, 0.05)",
-        borderRadius: "6px",
-        boxShadow: "0 4px 30px rgba(0, 0, 0, 0.1)",
-        backdropFilter: "blur(5px)",
-        WebkitBackdropFilter: "blur(5px)",
-        border: "1px solid rgba(255, 255, 255, 0.3)",
-
         marginBottom: "2%",
         marginTop: "2%",
-    }
+
+        ...container
+    },
+    button: {
+        border: "none",
+        padding: "5px",
+        borderRadius: "5px",
+        boxShadow: "2px 1px 1px grey",
+        background: "green",
+        fontSize: "30px",
+    },
+    container: container
 }
 
 export default style;
