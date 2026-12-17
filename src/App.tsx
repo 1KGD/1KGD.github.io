@@ -1,6 +1,5 @@
 import React from 'react';
 import Layout from './common/Layout';
-import mdxComponents from './common/Mdx';
 import * as Router from 'react-router';
 import style from './style';
 import Homepage from './pages/homepage.mdx';
@@ -13,6 +12,7 @@ export default function App(): React.JSX.Element {
             <Router.MemoryRouter useTransitions>
                 <Router.Routes>
                     <Router.Route path="/" element={<Mdx element={<Homepage />} />} />
+                    <Router.Route path="/foo" element={<h1>test</h1>} />
                 </Router.Routes>
             </Router.MemoryRouter>
         </Layout>

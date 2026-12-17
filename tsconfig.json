@@ -16,7 +16,7 @@
         "strictNullChecks": false,
         "forceConsistentCasingInFileNames": true,
         "types": [
-            "vite/client"
+            "vite/client",
         ],
         "lib": [
             "ES2024",
