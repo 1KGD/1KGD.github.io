@@ -14,7 +14,7 @@ export default function PageNav({ pages }: { pages: PageEntry[] }): React.JSX.El
 }
 
 function NavEntry({ page }: { page: PageEntry }): React.JSX.Element {
-    return <Router.NavLink to={page.href} style={{ width: "15%", aspectRatio: 1, margin: "5%", ...style.container }}>
-        <h2>{page.title}</h2>
+    return <Router.NavLink to={page.href} style={{ width: "15%", aspectRatio: 1, margin: "5%", display: "flex", ...style.container }}>
+        <h2 style={{ margin: "auto" }}>{page.title}</h2>
     </Router.NavLink>
 }
