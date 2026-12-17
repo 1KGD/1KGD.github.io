@@ -1,9 +1,10 @@
 import React from 'react';
+import * as Router from 'react-router';
 import style from '../style';
 
 function TopBar(): React.JSX.Element {
     return <div style={style.topBar}>
-        <span style={{ margin: "auto" }}>Top Bar</span>
+        <Router.NavLink to="/" style={{ margin: "auto" }}>Top Bar</Router.NavLink>
     </div>
 }
 
