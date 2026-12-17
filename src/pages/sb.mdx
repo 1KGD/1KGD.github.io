@@ -1,3 +1,25 @@
 import DemoEmbed from '../components/DemoEmbed';
+import Title from '../components/Title'
 
 <DemoEmbed url="https://1kgd.github.io/sb" />
+
+<Title>Starbloom</Title>
+
+rops 
+optional enter: "auto", "none", a string, or an object.
+optional exit: "auto", "none", a string, or an object.
+optional update: "auto", "none", a string, or an object.
+optional share: "auto", "none", a string, or an object.
+optional default: "auto", "none", a string, or an object.
+Caveats 
+If default is "none" then all other triggers are turned off unless explicitly listed.
+Values 
+View Transition class values can be:
+
+auto: the default. Uses the browser default animation.
+none: disable animations for this type. a custom CSS class name to use for customizing View Transitions.
+Object values can be an object with string keys and a value of auto, none or a custom className:
+
+applies value if the animation matches the Transition Type.
+ the default value to apply if no Transition Type is matched.
+For example, you can define a ViewTransition as:
